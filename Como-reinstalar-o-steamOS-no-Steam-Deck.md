@@ -10,9 +10,9 @@ Agora vamos ao guia:
 
 1. Baixe a imagem de recuperação [deste link](https://store.steampowered.com/steamos/download/?ver=steamdeck&%3Bsnr) (inicia o download imediatamente).
 2. Prepare a chave USB. Dependendo do sistema operacional, siga um dos guias abaixo:
-- Windows: baixe e execute o [Rufus](https://rufus.ie/en/). Selecione o arquivo de recuperação e grave-o em sua unidade. Você não precisa alterar nenhuma das configurações. Lembre-se de que o Rufus formatará o pen drive.
-- macOS: baixe e execute o [Balena Etcher](https://www.balena.io/etcher/). Selecione o arquivo de recuperação e grave-o em sua unidade. Lembre-se de que o Etcher formatará o pen drive.
-- Linux: No Linux, você também pode usar o [Balena Etcher](https://www.balena.io/etcher/). Selecione o arquivo de recuperação e grave-o em sua unidade. Lembre-se de que o Etcher formatará o pen drive.
+- ```Windows:``` baixe e execute o [Rufus](https://rufus.ie/en/). Selecione o arquivo de recuperação e grave-o em sua unidade. Você não precisa alterar nenhuma das configurações. Lembre-se de que o Rufus formatará o pen drive.
+- ```macOS:``` baixe e execute o [Balena Etcher](https://www.balena.io/etcher/). Selecione o arquivo de recuperação e grave-o em sua unidade. Lembre-se de que o Etcher formatará o pen drive.
+- ```Linux:``` No Linux, você também pode usar o [Balena Etcher](https://www.balena.io/etcher/). Selecione o arquivo de recuperação e grave-o em sua unidade. Lembre-se de que o Etcher formatará o pen drive.
 3. Conecte seu pen drive ao Steam Deck.
 4. Desligue o Steam Deck. Clique no ```botão Steam```, vá até ```Power``` e depois ```Desligar```. Se estiver congelado, segure o ```botão Power``` até que o deck esteja desligado.
 5. Com o Deck desligado, mantenha pressionado o ```botão Diminuir volume``` e clique no ```botão Liga/Desliga```. Quando ouvir o toque, solte o ```botão Diminuir volume```.
