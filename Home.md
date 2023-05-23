@@ -80,3 +80,13 @@ Agora, para formatar o cartão microSD: Pressione o ```botão Steam``` e role pa
 No entanto, você deseja fazer isso para obter a melhor compatibilidade. A formatação do meu cartão microSD demorou muito, então tome um café ou algo assim.
 
 E caso o processo falhe: [como o usuário N7even explica no Reddit](https://www.reddit.com/r/SteamDeck/comments/x0j4dk/comment/im8r6np/?context=3&ref=overkill.wtf), se você usou o cartão microSD em outro dispositivo antes, formate o cartão microSD no seu PC com Windows para NTFS, reinicie o Steam Deck e coloque o cartão MicroSD de volta. agora deve formatar.
+
+## Conheça o Menu de Acesso Rápido e suas configurações gráficas
+
+Se você pressionar o botão de três pontos, também conhecido como menu de acesso rápido, verá um painel deslizar da direita. Está dividido em vários grupos, todos identificáveis ​​por um ícone.
+
+- O ícone de sino é a ```aba de Notificações```. Aqui você vê a atividade de seus amigos e outras notificações.
+- A próxima guia é a ```aba de amigos``` e é bastante autoexplicativa.
+- O ícone de engrenagem representa as ```Quick Settings/configurações rápidas```. Aqui você pode alterar os níveis de brilho e áudio, ativar diferentes opções de conectividade (Wi-Fi, Bluetooth, etc.) e ativar o Rumble e o Steam Haptics.
+- O ícone da bateria é a ```aba Desempenho``` e temos um guia completo explicando o que as diferentes opções fazem. Você pode encontrá-lo aqui(em breve).
+- O ponto de interrogação é a ```seção de ajuda``` do menu.
