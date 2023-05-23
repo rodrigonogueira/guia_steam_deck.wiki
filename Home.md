@@ -1,4 +1,4 @@
-# Steam Deck Starter Guide: Veja o que fazer primeiro
+# Steam Deck Guia Para Iniciantes: Veja o que fazer primeiro
 
 ![image](https://github.com/rodrigonogueira/guia_steam_deck/assets/1234167/fea7e115-c7a5-4186-ba56-969273f73a52)
 
