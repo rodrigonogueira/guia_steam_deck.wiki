@@ -93,4 +93,4 @@ Se você pressionar o ```botão de três pontos```, também conhecido como ```me
 
 ## Instale jogos compatíveis
 
-Eu recomendo que você comece sua primeira experiência de jogo no Deck usando jogos que são totalmente compatíveis imediatamente. Você pode encontrar uma ```[lista oficial de títulos compatíveis compilada pela Valve aqui](https://store.steampowered.com/greatondeck)```.
+Eu recomendo que você comece sua primeira experiência de jogo no Deck usando jogos que são totalmente compatíveis imediatamente. Você pode encontrar uma **[lista oficial de títulos compatíveis compilada pela Valve aqui](https://store.steampowered.com/greatondeck)**.
