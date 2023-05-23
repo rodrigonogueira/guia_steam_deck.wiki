@@ -71,12 +71,12 @@ Antes de entrar em pânico, uma maneira de resolver esse problema, se for realme
 
 ## Formate seu cartão microSD
 
-Se você ainda não possui um, terá a melhor experiência usando um cartão microSD mencionando as seguintes palavras-chave: SDXC, U3, A2 e V30. Estes são os que você deseja. Quanto mais armazenamento, melhor. Eu tenho este.
+Se você ainda não possui um, terá a melhor experiência usando um cartão microSD mencionando as seguintes palavras-chave: ```SDXC```, ```U3```, ```A2``` e ```V30```. Estes são os que você deseja. Quanto mais armazenamento, melhor. Eu tenho [este](https://www.samsung.com/uk/memory-storage/memory-card/evo-plus-512gb-microsd-card-mb-mc512ka-eu/).
 
 Além disso, não se preocupe com pequenas diferenças nas velocidades de leitura e gravação porque o Steam Deck atinge velocidades de leitura de cerca de 100 MB/s e velocidades de gravação de 90 MB/s.
 
-Agora, para formatar o cartão microSD: Pressione o botão Steam e role para baixo até Configurações. Em Sistema, você encontrará Formatar cartão SD. Cuidado, isso destruirá todos os arquivos do cartão.
+Agora, para formatar o cartão microSD: Pressione o ```botão Steam``` e role para baixo até ```Settings/Configurações```. Em ```System/Sistema```, você encontrará ```Formatar cartão SD```. Cuidado, isso destruirá todos os arquivos do cartão.
 
 No entanto, você deseja fazer isso para obter a melhor compatibilidade. A formatação do meu cartão microSD demorou muito, então tome um café ou algo assim.
 
-E caso o processo falhe: como o usuário N7even explica no Reddit, se você usou o cartão microSD em outro dispositivo antes, formate o cartão microSD no seu PC com Windows para NTFS, reinicie o Steam Deck e coloque o cartão MicroSD de volta. agora deve formatar.
+E caso o processo falhe: [como o usuário N7even explica no Reddit](https://www.reddit.com/r/SteamDeck/comments/x0j4dk/comment/im8r6np/?context=3&ref=overkill.wtf), se você usou o cartão microSD em outro dispositivo antes, formate o cartão microSD no seu PC com Windows para NTFS, reinicie o Steam Deck e coloque o cartão MicroSD de volta. agora deve formatar.
