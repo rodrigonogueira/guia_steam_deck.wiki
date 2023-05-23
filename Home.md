@@ -1,5 +1,8 @@
 # Steam Deck Starter Guide: Veja o que fazer primeiro
 
+![image](https://github.com/rodrigonogueira/guia_steam_deck/assets/1234167/fea7e115-c7a5-4186-ba56-969273f73a52)
+
+
 Então, você acabou de adquirir seu Steam Deck e precisa de ajuda para começar? Este guia cobre você.
 
 Analisaremos ```as coisas mais importantes que você deseja fazer para obter a melhor experiência com seu Steam Deck``` desde o início.
