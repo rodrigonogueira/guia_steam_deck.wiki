@@ -79,7 +79,7 @@ Agora, para formatar o cartão microSD: Pressione o ```botão Steam``` e role pa
 
 No entanto, você deseja fazer isso para obter a melhor compatibilidade. A formatação do meu cartão microSD demorou muito, então tome um café ou algo assim.
 
-E caso o processo falhe: [como o usuário N7even explica no Reddit](https://www.reddit.com/r/SteamDeck/comments/x0j4dk/comment/im8r6np/?context=3&ref=overkill.wtf), se você usou o cartão microSD em outro dispositivo antes, formate o cartão microSD no seu PC com Windows para NTFS, reinicie o Steam Deck e coloque o cartão MicroSD de volta. agora deve formatar.
+E caso o processo falhe: [como o usuário N7even explica no Reddit](https://www.reddit.com/r/SteamDeck/comments/x0j4dk/comment/im8r6np/?context=3), se você usou o cartão microSD em outro dispositivo antes, formate o cartão microSD no seu PC com Windows para NTFS, reinicie o Steam Deck e coloque o cartão MicroSD de volta. agora deve formatar.
 
 ## Conheça o Menu de Acesso Rápido e suas configurações gráficas
 
