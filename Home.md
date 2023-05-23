@@ -83,7 +83,7 @@ E caso o processo falhe: [como o usuário N7even explica no Reddit](https://www.
 
 ## Conheça o Menu de Acesso Rápido e suas configurações gráficas
 
-Se você pressionar o botão de três pontos, também conhecido como menu de acesso rápido, verá um painel deslizar da direita. Está dividido em vários grupos, todos identificáveis ​​por um ícone.
+Se você pressionar o ```botão de três pontos```, também conhecido como ```menu de acesso rápido```, verá um painel deslizar da direita. Está dividido em vários grupos, todos identificáveis ​​por um ícone.
 
 - O ícone de sino é a ```aba de Notificações```. Aqui você vê a atividade de seus amigos e outras notificações.
 - A próxima guia é a ```aba de amigos``` e é bastante autoexplicativa.
