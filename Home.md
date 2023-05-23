@@ -26,6 +26,8 @@ Eu executo a compilação de visualização. Então, novamente, não me importo 
 
 Certifique-se de tocar em ```Verificar se há atualizações``` e deixe tudo instalar.
 
+***
+
 ## Verifique se há problemas
 
 Depois de instalar todas as atualizações, é hora de verificar se há algum problema no Steam Deck.
@@ -54,6 +56,8 @@ Como alternativa, baixe o jogo gratuito Aperture Desk Job(https://store.steampow
 E se o seu Steam Deck parar de responder, você pode forçar uma reinicialização pressionando o ```power button/botão liga``` desliga por três segundos. Se o Steam Deck ainda não responder, pode ser um problema no nível do sistema operacional - tente segurar o ```power button/botão liga``` desliga por dez segundos.
 
 
+***
+
 ## Calibre sua bateria, se necessário
 
 Às vezes, a bateria não parece calibrada corretamente de fábrica e seu Steam Deck pode relatar uma porcentagem de integridade da bateria significativamente menor do que a realmente correta. Eu tive esse problema, pois meu Steam Deck exibia uma capacidade máxima de bateria de 82% na primeira vez que o inicializei, em vez dos 100 esperados. Se você tiver problemas semelhantes, continue lendo.
@@ -69,6 +73,8 @@ Antes de entrar em pânico, uma maneira de resolver esse problema, se for realme
 
 *Observação: as etapas de bateria acima são necessárias apenas se você estiver enfrentando algum tipo de problema de integridade da bateria.*
 
+***
+
 ## Formate seu cartão microSD
 
 Se você ainda não possui um, terá a melhor experiência usando um cartão microSD mencionando as seguintes palavras-chave: ```SDXC```, ```U3```, ```A2``` e ```V30```. Estes são os que você deseja. Quanto mais armazenamento, melhor. Eu tenho [este](https://www.samsung.com/uk/memory-storage/memory-card/evo-plus-512gb-microsd-card-mb-mc512ka-eu/).
@@ -81,6 +87,8 @@ No entanto, você deseja fazer isso para obter a melhor compatibilidade. A forma
 
 E caso o processo falhe: [como o usuário N7even explica no Reddit](https://www.reddit.com/r/SteamDeck/comments/x0j4dk/comment/im8r6np/?context=3), se você usou o cartão microSD em outro dispositivo antes, formate o cartão microSD no seu PC com Windows para NTFS, reinicie o Steam Deck e coloque o cartão MicroSD de volta. agora deve formatar.
 
+***
+
 ## Conheça o Menu de Acesso Rápido e suas configurações gráficas
 
 Se você pressionar o ```botão de três pontos```, também conhecido como ```menu de acesso rápido```, verá um painel deslizar da direita. Está dividido em vários grupos, todos identificáveis ​​por um ícone.
@@ -91,6 +99,8 @@ Se você pressionar o ```botão de três pontos```, também conhecido como ```me
 - O ícone da bateria é a ```aba Desempenho``` e temos um guia completo explicando o que as diferentes opções fazem. Você pode encontrá-lo aqui(em breve).
 - O ponto de interrogação é a ```seção de ajuda``` do menu.
 
+***
+
 ## Instale jogos compatíveis
 
 Eu recomendo que você comece sua primeira experiência de jogo no Deck usando jogos que são totalmente compatíveis imediatamente. Você pode encontrar uma **[lista oficial de títulos compatíveis compilada pela Valve aqui](https://store.steampowered.com/greatondeck)**.
@@ -99,17 +109,23 @@ Eu recomendo que você comece sua primeira experiência de jogo no Deck usando j
 
 Você obterá a melhor experiência usando um cabo ethernet, pois isso proporcionará uma conexão muito mais estável. Eu uso este [adaptador USB-C](https://jsaux.com/products/steam-deck-docking-station).
 
+***
+
 ## Instale jogos "incompatíveis"
 
 Embora o pessoal da Valve faça o possível para testar a compatibilidade dos jogos para o Steam Deck, eles não podem fazer muito. Além disso, seu critério geralmente é que um jogo seja executado sem nenhum trabalho necessário do usuário.
 
 Mas isso não significa que um jogo com classificação incompatível ou desconhecida não funcione. Porque muitas vezes, com apenas um pouco de investimento de tempo de sua parte, você pode fazer os jogos rodarem. Felizmente, existe o [protondb](https://www.protondb.com/), um site criado pela comunidade que lista todos os diferentes ajustes necessários para fazer os jogos rodarem (há mais sobre o Proton abaixo).
 
+***
+
 ## Compre alguns acessórios
 
 Graças a uma próspera comunidade de terceiros, existem muitos acessórios excelentes para o Steam Deck, desde Docks, Power Banks, SSDs externos, controles, cases de viagem e muito mais.
 
 Eu recomendo muito um Power Bank e uma case que de para acoplar o Power Bank eu uso esses [Power Bank](https://www.amazon.co.uk/dp/B08ML1PHB2?ref=nb_sb_ss_w_as-reorder-t1_k0_1_9&amp=&crid=2RYXPSFBR1EC0&amp=&sprefix=charmast+) e [Case](https://jsaux.com/products/modcase-for-steam-deck-pc0104) 
+
+***
 
 ## Otimize o layout dos controles para o seu estilo de jogo
 
@@ -127,3 +143,14 @@ Se você não estiver familiarizado com o Linux, sugiro que inicialize no modo d
 O steamOS executa uma versão modificada do [Arch Linux](https://archlinux.org/) com o ambiente de desktop [KDE Plasma](https://kde.org/plasma-desktop/). Na maioria dos casos, o software que você instala no modo desktop é ['Flatpaks'](https://www.flatpak.org/) e você os instala por meio do Discover.
 
 Lembre-se desses dois termos (```Discover``` e ```Flatpaks```) porque você os verá mencionados com frequência nos guias. Resumindo, o Discovery é comparável à App Store do iPhone, com Flatpaks sendo os aplicativos reais do iPhone. Algum entusiasta do Linux em algum lugar pode ter sofrido um ataque cardíaco por eu dizer isso, mas é uma analogia bastante sólida.
+
+Outro termo que você precisa conhecer é próton. Proton é uma camada de compatibilidade desenvolvida pela Valve para fazer os jogos do Windows rodarem no Linux. É co-desenvolvido pela CodeWeavers e baseado no [Wine](https://www.winehq.org/). Na verdade, o software Windows não pode ser executado sem isso no Linux, pois ambos são incompatíveis.
+
+![image](https://github.com/rodrigonogueira/guia_steam_deck/assets/1234167/26708d54-5b0b-4029-a1c0-4c5bcfb6ac06)
+
+O Steam Deck é fornecido com o Proton pronto para uso, mas há uma compilação da comunidade chamada GE-Proton (também conhecido como Proton-GE, seu nome antigo). Ele pode corrigir a compatibilidade de certos jogos. Aqui está como você o instala:
+
+https://github.com/rodrigonogueira/guia_steam_deck/wiki/O-que-%C3%A9-GE-Proton-e-como-instal%C3%A1-lo-no-Steam-Deck
+
+
+***
