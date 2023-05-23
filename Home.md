@@ -119,3 +119,11 @@ Com base nisso, a Valve oferece aos jogadores a possibilidade de criar seus pró
 ![image](https://github.com/rodrigonogueira/guia_steam_deck/assets/1234167/6df46583-5042-449d-8e30-0f9cca181308)
 
 Para baixar um layout de comunidade, tudo o que você precisa fazer é ir para a página do jogo, clicar no ```ícone do controle```, clicar no layout ativo no momento e navegar à direita para ```layouts de comunidade```. Aqui você encontrará tudo o que a comunidade preparou, com uma classificação e uma informação mostrando quantas horas toda a comunidade jogou usando aquele layout específico.
+
+## Inicialize no modo Desktop e conheça o steamOS
+
+Se você não estiver familiarizado com o Linux, sugiro que inicialize no modo de área de trabalho e se familiarize com o steamOS. Clique no ```botão Steam```, vá até ```Power``` e clique em ```Switch to Desktop Mode/Mudar para Área de Trabalho```. Aguarde o deck reiniciar.
+
+O steamOS executa uma versão modificada do [Arch Linux](https://archlinux.org/) com o ambiente de desktop [KDE Plasma](https://kde.org/plasma-desktop/). Na maioria dos casos, o software que você instala no modo desktop é ['Flatpaks'](https://www.flatpak.org/) e você os instala por meio do Discover.
+
+Lembre-se desses dois termos (```Discover``` e ```Flatpaks```) porque você os verá mencionados com frequência nos guias. Resumindo, o Discovery é comparável à App Store do iPhone, com Flatpaks sendo os aplicativos reais do iPhone. Algum entusiasta do Linux em algum lugar pode ter sofrido um ataque cardíaco por eu dizer isso, mas é uma analogia bastante sólida.
