@@ -110,3 +110,12 @@ Mas isso não significa que um jogo com classificação incompatível ou desconh
 Graças a uma próspera comunidade de terceiros, existem muitos acessórios excelentes para o Steam Deck, desde Docks, Power Banks, SSDs externos, controles, cases de viagem e muito mais.
 
 Eu recomendo muito um Power Bank e uma case que de para acoplar o Power Bank eu uso esses [Power Bank](https://www.amazon.co.uk/dp/B08ML1PHB2?ref=nb_sb_ss_w_as-reorder-t1_k0_1_9&amp=&crid=2RYXPSFBR1EC0&amp=&sprefix=charmast+) e [Case](https://jsaux.com/products/modcase-for-steam-deck-pc0104) 
+
+## Otimize o layout dos controles para o seu estilo de jogo
+
+Um dos melhores recursos do Steam Deck é o grande número de opções de entrada que você tem. Não importa se você prefere usar um mouse, um gamepad ou a tela sensível ao toque; o Steam Deck tem tudo o que você precisa.
+
+Com base nisso, a Valve oferece aos jogadores a possibilidade de criar seus próprios layouts de controle e compartilhá-los com a comunidade.
+![image](https://github.com/rodrigonogueira/guia_steam_deck/assets/1234167/6df46583-5042-449d-8e30-0f9cca181308)
+
+Para baixar um layout de comunidade, tudo o que você precisa fazer é ir para a página do jogo, clicar no ```ícone do controle```, clicar no layout ativo no momento e navegar à direita para ```layouts de comunidade```. Aqui você encontrará tudo o que a comunidade preparou, com uma classificação e uma informação mostrando quantas horas toda a comunidade jogou usando aquele layout específico.
