@@ -154,3 +154,32 @@ https://github.com/rodrigonogueira/guia_steam_deck/wiki/O-que-%C3%A9-GE-Proton-e
 
 
 ***
+
+## O Terminal é principalmente seu amigo, mas pode ser seu inimigo
+
+No Linux, muitas coisas acontecem por meio do terminal. Mas o terminal pode ser incrivelmente intimidador se você não souber o que fazer.
+
+Ao seguir muitos guias, inclusive o nosso, mais cedo ou mais tarde, você terá que usar o terminal. Principalmente, tudo o que você precisa fazer é copiar uma linha aqui e ali e apertar enter.
+
+Embora copiar e colar seja bom o suficiente para a maioria, ainda vale a pena aprender o básico. Aqui está um ótimo guia, cortesia do [usuário do Reddit Lord_Saren](https://www.reddit.com/r/SteamDeck/comments/x0j4dk/comment/im8tqsc/?context=3):
+
+https://tutorialforlinux.com/2018/03/20/arch-linux-terminal-tutorial-for-beginners/
+
+Além disso, cuidado. Você pode destruir seu sistema copiando/colando aleatoriamente linhas de comando sem saber o que elas fazem. Portanto, se a fonte não for confiável, não siga tudo cegamente. Especialmente se eles mencionarem ```rm```.
+
+Basicamente: Tome com cuidado.
+
+***
+
+## Saiba como fazer backup de seus dados
+ 
+Depois de configurar seu Steam Deck, uma etapa que recomendamos é aprender a criar um backup ou um clone do seu Disco:
+
+https://github.com/rodrigonogueira/guia_steam_deck/wiki/Como-fazer-backup-e-clonar-seu-Steam-Deck
+
+Com este guia que escrevemos, vamos movê-lo passo a passo e ensiná-lo a criar um backup de seus dados.
+
+
+***
+
+
