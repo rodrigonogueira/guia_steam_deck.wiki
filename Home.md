@@ -94,3 +94,19 @@ Se você pressionar o ```botão de três pontos```, também conhecido como ```me
 ## Instale jogos compatíveis
 
 Eu recomendo que você comece sua primeira experiência de jogo no Deck usando jogos que são totalmente compatíveis imediatamente. Você pode encontrar uma **[lista oficial de títulos compatíveis compilada pela Valve aqui](https://store.steampowered.com/greatondeck)**.
+
+![image](https://github.com/rodrigonogueira/guia_steam_deck/assets/1234167/950736b9-1496-4fbf-b8ec-b2f5a859878a)
+
+Você obterá a melhor experiência usando um cabo ethernet, pois isso proporcionará uma conexão muito mais estável. Eu uso este [adaptador USB-C](https://jsaux.com/products/steam-deck-docking-station).
+
+## Instale jogos "incompatíveis"
+
+Embora o pessoal da Valve faça o possível para testar a compatibilidade dos jogos para o Steam Deck, eles não podem fazer muito. Além disso, seu critério geralmente é que um jogo seja executado sem nenhum trabalho necessário do usuário.
+
+Mas isso não significa que um jogo com classificação incompatível ou desconhecida não funcione. Porque muitas vezes, com apenas um pouco de investimento de tempo de sua parte, você pode fazer os jogos rodarem. Felizmente, existe o [protondb](https://www.protondb.com/), um site criado pela comunidade que lista todos os diferentes ajustes necessários para fazer os jogos rodarem (há mais sobre o Proton abaixo).
+
+## Compre alguns acessórios
+
+Graças a uma próspera comunidade de terceiros, existem muitos acessórios excelentes para o Steam Deck, desde Docks, Power Banks, SSDs externos, controles, cases de viagem e muito mais.
+
+Eu recomendo muito um Power Bank e uma case que de para acoplar o Power Bank eu uso esses [Power Bank](https://www.amazon.co.uk/dp/B08ML1PHB2?ref=nb_sb_ss_w_as-reorder-t1_k0_1_9&amp=&crid=2RYXPSFBR1EC0&amp=&sprefix=charmast+) e [Case](https://jsaux.com/products/modcase-for-steam-deck-pc0104) 
