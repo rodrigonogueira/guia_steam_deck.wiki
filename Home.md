@@ -219,4 +219,10 @@ Assim, você pode usá-los na área de trabalho ou no modo de jogo.
 + Você simplesmente terá que escolher qual iniciador instalar e deixar o script cuidar do resto. 💻 Nenhum arquivo é deixado em seus "Downloads" eles são excluídos após a instalação.
 + Depois de executar o script, ```inicie o Steam em seu Steam Deck```. Você encontrará os novos lançadores em sua biblioteca na guia não-steam. Clique em um iniciador para ver seus jogos instalados dessa loja e inicie-os diretamente do Steam! Mesmo no modo de jogo   
 
+***
 
+## ..e por ultimo se algo der errado, aqui está como reinstalar o steamOS
+
+Espero que você não precise fazer isso, mas se algo der errado, aqui está um guia explicando como reinstalar o steamOS:
+
+https://github.com/rodrigonogueira/guia_steam_deck/wiki/Como-reinstalar-o-steamOS-no-Steam-Deck
