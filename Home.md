@@ -90,3 +90,7 @@ Se você pressionar o ```botão de três pontos```, também conhecido como ```me
 - O ícone de engrenagem representa as ```Quick Settings/configurações rápidas```. Aqui você pode alterar os níveis de brilho e áudio, ativar diferentes opções de conectividade (Wi-Fi, Bluetooth, etc.) e ativar o Rumble e o Steam Haptics.
 - O ícone da bateria é a ```aba Desempenho``` e temos um guia completo explicando o que as diferentes opções fazem. Você pode encontrá-lo aqui(em breve).
 - O ponto de interrogação é a ```seção de ajuda``` do menu.
+
+## Instale jogos compatíveis
+
+Eu recomendo que você comece sua primeira experiência de jogo no Deck usando jogos que são totalmente compatíveis imediatamente. Você pode encontrar uma ```[lista oficial de títulos compatíveis compilada pela Valve aqui](https://store.steampowered.com/greatondeck)```.
