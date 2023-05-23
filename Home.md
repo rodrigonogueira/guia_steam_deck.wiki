@@ -188,17 +188,17 @@ Você pode instalar cada loja individualmente baixando o arquivo executável no 
 
 ![image](https://github.com/rodrigonogueira/guia_steam_deck/assets/1234167/0551070e-9b96-4b5c-b779-45e6beb5c548)
 
-# NonSteamLaunchers 🚀
+### NonSteamLaunchers 🚀
 
 Este script instala o ```GE-Proton``` mais recente, instala ```Non-Steam-Launchers``` em uma pasta de prefixo Proton exclusiva no caminho da pasta compatdata chamada "NonSteamLaunchers" e os adiciona à sua Biblioteca Steam.
 Assim, você pode usá-los na área de trabalho ou no modo de jogo.
 
-## Características ✅
+Características ✅
 - Instalação automática dos ```launchers mais populares``` em seu Steam Deck 🎮
 - Gerencie automaticamente o download e a ```instalação dos launchers escolhidos``` ⌚
 - Suporte ```MicroSD``` 💾 Este script suporta mover todo o prefixo para um microSD. O script instalará inicializadores e jogos no seu cartão SD, e os inicializadores no Steam apontarão para a instalação do cartão SD. Isso permite que você economize espaço de armazenamento interno em seu Steam Deck!
 
-## Launchers Disponiveis 🛍
+** Launchers Disponiveis 🛍 **
 - Battle.net ✔️
 - Epic Games ✔️
 - GOG Galáxy ✔️
@@ -213,7 +213,7 @@ Assim, você pode usá-los na área de trabalho ou no modo de jogo.
 - Rockstar Games Launcher ✔️
 
 
-# Como Instalar🔧
+** Como Instalar🔧 **
 + Vá para o ```modo de área de trabalho```, clique com o botão direito [AQUI](https://github.com/moraroy/NonSteamLaunchers-On-Steam-Deck/raw/main/NonSteamLaunchers.desktop) e salve o arquivo .desktop na área de trabalho do Steam Deck.
 + Vá para a área de trabalho, ```clique no ícone NonSteamLaunchers```, ele fará o download e executará o NonSteamLaunchers.sh mais recente deste repositório e o executará.
 + Você simplesmente terá que escolher qual iniciador instalar e deixar o script cuidar do resto. 💻 Nenhum arquivo é deixado em seus "Downloads" eles são excluídos após a instalação.
