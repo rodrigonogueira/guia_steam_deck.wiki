@@ -33,11 +33,11 @@ Para tornar isso possível, você precisa instalar diferentes aplicativos de emu
 
 # Nintendo Switch: Yuzu
 
-Onde colocar os jogos?
+## Onde colocar os jogos?
 Os jogos do switch devem ser colocados no diretório ```retrodeck/roms/switch/```.
 Os jogos podem vir em vários formatos diferentes: ```XCI``` ```NSP``` ```NCA``` ```NSO``` ```NRO```.
 
-Onde eu coloco os arquivos do BIOS?
+## Onde eu coloco os arquivos do BIOS?
 Yuzu precisa dos arquivos de chave ```prod.keys```, ```title.keys``` e os ```arquivos de firmware``` nos seguintes diretórios:
 
 Baixe as Keys(chaves) no link criptografado abaixo:
