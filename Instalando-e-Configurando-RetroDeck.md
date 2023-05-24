@@ -30,3 +30,26 @@ Para tornar isso possível, você precisa instalar diferentes aplicativos de emu
 - Adicione o layout para RetroDECK chamado ```RetroDECK: Layout oficial``` com um número de versão.
 - Agora você pode usar o RetroDECK e está pronto para preencher com ROMS.
 *NOTA: Para alguns emuladores você precisa adicionar as BIOS ao RetroDECK.
+
+## Nintendo Switch: Yuzu
+
+Onde colocar os jogos?
+Os jogos do switch devem ser colocados no diretório ```retrodeck/roms/switch/```.
+Os jogos podem vir em vários formatos diferentes: ```XCI``` ```NSP``` ```NCA``` ```NSO``` ```NRO```.
+
+Onde eu coloco os arquivos do BIOS?
+Yuzu precisa dos arquivos de chave ```prod.keys```, ```title.keys``` e os ```arquivos de firmware``` nos seguintes diretórios:
+
+Baixe as Keys(chaves) no link criptografado abaixo:
+
+Keys: 16.0.3 ```aHR0cHM6Ly9hbm9uZmlsZXMuY29tL0cxczVoM3Q1ejkvS2V5c18xNl8wXzNfN3o=```
+
+Coloque os arquivos na pasta Keys: ```~/retrodeck/bios/switch/keys```
+
+Baixe o Firmware no link criptografado abaixo:
+
+Firmware: ```aHR0cHM6Ly9kYXJ0aHN0ZXJuaWUubmV0L3N3aXRjaC1maXJtd2FyZXMv```
+
+Extraia todo conteúdo do Firmware dentro da pasta registered: ```~/retrodeck/bios/switch/registered```
+
+*Nota: Os links estão criptografado então utilize algum site ou programa para mostrar o link real como por exemplo https://www.base64decode.org/ *
