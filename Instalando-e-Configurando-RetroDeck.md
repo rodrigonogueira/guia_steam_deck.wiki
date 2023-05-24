@@ -31,7 +31,7 @@ Para tornar isso possível, você precisa instalar diferentes aplicativos de emu
 - Agora você pode usar o RetroDECK e está pronto para preencher com ROMS.
 *NOTA: Para alguns emuladores você precisa adicionar as BIOS ao RetroDECK.
 
-## Nintendo Switch: Yuzu
+# Nintendo Switch: Yuzu
 
 Onde colocar os jogos?
 Os jogos do switch devem ser colocados no diretório ```retrodeck/roms/switch/```.
