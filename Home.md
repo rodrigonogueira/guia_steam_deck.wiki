@@ -185,7 +185,7 @@ Com este guia que escrevemos, vamos movê-lo passo a passo e ensiná-lo a criar 
 
 ***
 
-## Instalar jogos não disponíveis através do Steam
+## Instalar jogos não disponíveis na Steam
 
 Você pode instalar cada loja individualmente baixando o arquivo executável no site de cada uma, mas eu particularmente recomendo utilizarem esse instalador [NonSteamLaunchers On Steam Deck](https://github.com/moraroy/NonSteamLaunchers-On-Steam-Deck), com o NonSteamLaunchers você pode instalar todas as Lojas que desejar de uma vez 
 
