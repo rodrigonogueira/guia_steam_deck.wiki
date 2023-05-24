@@ -53,3 +53,18 @@ Firmware: ```aHR0cHM6Ly9kYXJ0aHN0ZXJuaWUubmV0L3N3aXRjaC1maXJtd2FyZXMv```
 Extraia todo conteúdo do Firmware dentro da pasta registered: ```~/retrodeck/bios/switch/registered```
 
 *Nota: Os links estão criptografado então utilize algum site ou programa para mostrar o link real como por exemplo https://www.base64decode.org/ *
+
+# Playstation 3: RPCS3
+
+## Onde colocar os jogos?
+Os jogos PS3 vêm como um diretório rip Blu-ray (pasta) com vários arquivos diferentes.
+
+Os jogos PS3 devem ser colocados no diretório ```retrodeck/roms/ps3/.```
+
+## Como: Instalar o firmware PS3UPDAT.PUP
+
+- Baixe o firmware PS3 mais recente ```PS3UPDAT.PUP``` da Sony [aqui](https://www.playstation.com/en-us/support/hardware/ps3/system-software/)
+- Abra o ```RetroDECK``` -> ```Tools``` -> ```Advanced``` -> ```RPCS3```.
+- Na interface RPCS3, navegue até ```File``` -> ```Install firmware```.
+- No navegador de arquivos, navegue e selecione o arquivo ```PS3UPDAT.PUP```.
+- O firmware agora deve ser instalado.
