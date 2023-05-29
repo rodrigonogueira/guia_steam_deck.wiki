@@ -224,6 +224,13 @@ Assim, você pode usá-los na área de trabalho ou no modo de jogo.
 
 ***
 
+## Melhorar desempenho dos Jogos
+
+Alguns jogos podem não rodar exatamente bem com a configuração padrão e muitas vezes precisamos alterar as configurações nós mesmos até acharmos uma configuração ideal. Sendo assim eu encontrei esse site onde tem várias configurações recomendadas para os jogos no Steam Deck.
+
+https://steamdeckhq.com/game-settings/
+
+***
 ## ..e por ultimo se algo der errado, aqui está como reinstalar o steamOS
 
 Espero que você não precise fazer isso, mas se algo der errado, aqui está um guia explicando como reinstalar o steamOS:
